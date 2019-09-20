@@ -1,4 +1,5 @@
 # Using Lepton 3.x on Raspberry PI (ja)
+[Qiita] [Raspberry PI で Lepton3.x を使う](https://qiita.com/higuchi-toshio-intec/items/da4f12e3e09426f45812)
 
 # はじめに
 簡易温度測定を行いたい
