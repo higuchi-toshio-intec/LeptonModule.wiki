@@ -90,10 +90,12 @@ Usage: raspberrypi_video [OPTION]...
                  e.g. sudo nice -n 0 ./raspberrypi_video -tl 3
  -ss x   SPI bus speed [MHz] (10 - 30)
            20 : 20MHz [default]
- -min x  min value for scaling (0 - 65535)
-           30000 [default]
- -max x  max value for scaling (0 - 65535)
-           32000 [default]
+ -min x  override minimum value for scaling (0 - 65535)
+           [default] automatic scaling range adjustment
+           e.g. -min 30000
+ -max x  override maximum value for scaling (0 - 65535)
+           [default] automatic scaling range adjustment
+           e.g. -max 32000
 ~~~
 
 - It works mode 'Lepton 2.x' by no option.
