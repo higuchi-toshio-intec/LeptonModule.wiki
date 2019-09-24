@@ -1,6 +1,3 @@
-# Using Lepton 3.x on Raspberry PI (ja)
-[Qiita] [Raspberry PI で Lepton3.x を使う](https://qiita.com/higuchi-toshio-intec/items/da4f12e3e09426f45812)
-
 # はじめに
 簡易温度測定を行いたい
 検索したところ、
@@ -70,7 +67,7 @@ Webにて、動作事例が掲載されているものがありますが、基�
      - これが重要
      - 従来の転送速度では、Lepton 2.x 系から増えたデータの転送が間に合わないようです
 - 追加で、使いにくい部分を修正
-  - 固定のレンジ（最小値/最大値）で色付け
+  - 固定のレンジ（最小値/最大値）で色付け可能とした（従来の自動レンジ調整がデフォルト）
      - 2.x では、１画面分のデータ取得ごとに最小値/最大値を求め色付けしていた
      - Lepton 3.x では、固定レンジでの色付けが本当に必要な機能（最悪１画面が４つのレンジで色付けになることは望んでいる機能ではない）
   - 色付けを選択可能とした
@@ -94,10 +91,12 @@ Usage: raspberrypi_video [OPTION]...
                  e.g. sudo nice -n 0 ./raspberrypi_video -tl 3
  -ss x   SPI bus speed [MHz] (10 - 30)
            20 : 20MHz [default]
- -min x  min value for scaling (0 - 65535)
-           30000 [default]
- -max x  max value for scaling (0 - 65535)
-           32000 [default]
+ -min x  override minimum value for scaling (0 - 65535)
+           [default] automatic scaling range detection
+           e.g. -min 30000
+ -max x  override maximum value for scaling (0 - 65535)
+           [default] automatic scaling range detection
+           e.g. -max 32000
 ~~~
 
 - オプション「無」では Lepton 2.x モードで稼働
@@ -114,19 +113,32 @@ $ sudo ./raspberrypi_video -tl 3
 - Lepton 3.x で虹色(rainbow)表示の場合
 
 ~~~
-$ sudo ./raspberrypi_video -tl 3 -cm 1
+$ sudo ./raspberrypi_video -tl 3 -cm 1 -min 30000 -max 32000
 ~~~
 こんな感じに表示される![lepton3-rainbow.png](https://qiita-image-store.s3.ap-northeast-1.amazonaws.com/0/427107/0618cf03-84ac-7088-b1df-a6e36da5a36c.png)
 
 - 心配性な方は、nice 指定
 
 ~~~
-$ sudo nice -n 0 ./raspberrypi_video -tl 3 -cm 1
+$ sudo nice -n 0 ./raspberrypi_video -tl 3 -cm 1 -min 30000 -max 32000
 ~~~
+
+- Lepton 3.x で min/max を指定しなかった場合
+
+~~~
+$ sudo ./raspberrypi_video -tl 3 -cm 1
+~~~
+
+こんな感じに表示される![auto_scaling_range_adjustment.png](https://qiita-image-store.s3.ap-northeast-1.amazonaws.com/0/427107/a77f237c-9861-78ed-8dd4-1ba5252efe30.png)
+
 
 ## ソースファイル公開
 - ご注意 master ではなく support_lepton3 ブランチ
   - https://github.com/higuchi-toshio-intec/LeptonModule/tree/support_lepton3
 
+# 追記(2019/09/24)
+- 『使い始めたばかりの人には「自動レンジ調整機能」が有用です』とのご意見をいただきました。ありがとうございます。
+  - 自分が使い始めたとき「自動レンジ調整機能」がなければ今の状況には到達していないと思います。
+  - **初心忘るべからず**
 
 <!-- eof -->
