@@ -92,10 +92,10 @@ Usage: raspberrypi_video [OPTION]...
  -ss x   SPI bus speed [MHz] (10 - 30)
            20 : 20MHz [default]
  -min x  override minimum value for scaling (0 - 65535)
-           [default] automatic scaling range detection
+           [default] automatic scaling range adjustment
            e.g. -min 30000
  -max x  override maximum value for scaling (0 - 65535)
-           [default] automatic scaling range detection
+           [default] automatic scaling range adjustment
            e.g. -max 32000
 ~~~
 
