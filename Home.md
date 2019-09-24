@@ -110,19 +110,32 @@ $ sudo ./raspberrypi_video -tl 3
 - Using Lepton 3.x and colored by rainbow
 
 ~~~
-$ sudo ./raspberrypi_video -tl 3 -cm 1
+$ sudo ./raspberrypi_video -tl 3 -cm 1 -min 30000 -max 32000
 ~~~
 Such an atmosphere![lepton3-rainbow.png](https://qiita-image-store.s3.ap-northeast-1.amazonaws.com/0/427107/0618cf03-84ac-7088-b1df-a6e36da5a36c.png)
 
 - use 'nice' command as you like
 
 ~~~
-$ sudo nice -n 0 ./raspberrypi_video -tl 3 -cm 1
+$ sudo nice -n 0 ./raspberrypi_video -tl 3 -cm 1 -min 30000 -max 32000
 ~~~
+
+- Using Lepton 3.x and colored by rainbow without min/max options
+
+~~~
+$ sudo ./raspberrypi_video -tl 3 -cm 1
+~~~
+Such an atmosphere![auto_scaling_range_adjustment.png](https://qiita-image-store.s3.ap-northeast-1.amazonaws.com/0/427107/a77f237c-9861-78ed-8dd4-1ba5252efe30.png)
 
 ## GitHub
 - [CAUTION] Please see 'support_lepton3', not 'master'.
   - https://github.com/higuchi-toshio-intec/LeptonModule/tree/support_lepton3
+
+# add (2019/09/24)
+- I got a good suggestion.
+  > the original automatic range adjustment feature is also convenient, especially for the first time user.
+  - If there ware not automatic scaling range adjustment function, I could not reach this state.
+  - **Never forget beginners's spirit**
 
 
 <!-- eof -->
