@@ -62,7 +62,7 @@ Webにて、動作事例が掲載されているものがありますが、基�
   - change pixels (80x60 --> 160x120)
   - get 'segment number'
   - recalcuration rows/cols
-  - cahnge SPI bus spped
+  - cahnge SPI bus speed
      - **IMPORTANT**
      - Data size increased 4 times. Then data transfer is not in time.
 - Improve difficult-to-use features
