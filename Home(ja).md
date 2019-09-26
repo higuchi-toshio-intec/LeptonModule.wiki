@@ -139,9 +139,22 @@ $ sudo ./raspberrypi_video -tl 3 -cm 1
 - ご注意 master ではなく support_lepton3 ブランチ
   - https://github.com/higuchi-toshio-intec/LeptonModule/tree/support_lepton3
 
-# 追記(2019/09/24)
+# 追記
+## 2019/09/24
 - 『使い始めたばかりの人には「自動レンジ調整機能」が有用です』とのご意見をいただきました。ありがとうございます。
   - 自分が使い始めたとき「自動レンジ調整機能」がなければ今の状況には到達していないと思います。
   - **初心忘るべからず**
+
+## 2019/09/26
+- GitHub の [groupgets/LeptonModule](https://github.com/groupgets/LeptonModule/)から「rpi4 使っているけど動かない」って連絡がきたよ orz
+  - Raspberry PI 4 は持っていないので確認できない
+  - 性能は rpi4 が rpi3 より上がっているはずだから、データを取りこぼす可能性は低いと思う
+  - それらしい原因を思いつかない
+- 今回の実行環境について書いていなかったので以下に書いたので、気になる人は見てください
+  - https://github.com/higuchi-toshio-intec/LeptonModule/wiki/Environment
+- PullRequest したときから動画で見せたかったので撮ってYouTubeにアップしました
+  - 「良い動き」とは思わないけど、「それなり」に動いていると思っています
+  - https://youtu.be/DWNsL8pUeFU
+
 
 <!-- eof -->
