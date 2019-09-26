@@ -136,11 +136,23 @@ Such an atmosphere![auto_scaling_range_adjustment.png](https://qiita-image-store
 - [CAUTION] Please see 'support_lepton3', not 'master'.
   - https://github.com/higuchi-toshio-intec/LeptonModule/tree/support_lepton3
 
-# add (2019/09/24)
+# Appendix
+## 2019/09/24
 - I got a good suggestion.
   > the original automatic range adjustment feature is also convenient, especially for the first time user.
   - If there ware not automatic scaling range adjustment function, I could not reach this state.
   - **Never forget beginners's spirit**
+
+## 2019/09/26
+- I got a response "It's really not usable for me though." from [groupgets/LeptonModule](https://github.com/groupgets/LeptonModule/)
+  - I have no Raspberry PI 4.
+  - His rpi4 has a higher performance CPU than rpi3. I think it's unlikely to lose data.
+  - I have no idea. sorry.
+- I didn't describe about the execution environment. Please see following link.
+  - https://github.com/higuchi-toshio-intec/LeptonModule/wiki/Environment
+- I uploaded a video
+  - It's not so good, but it's not so bad.
+  - https://youtu.be/DWNsL8pUeFU
 
 
 <!-- eof -->
