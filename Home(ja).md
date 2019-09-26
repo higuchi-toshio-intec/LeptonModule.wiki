@@ -74,7 +74,10 @@ Webにて、動作事例が掲載されているものがありますが、基�
   - 簡易ヘルプ表示（コマンドオプション説明）
 
 ## 実行
-- とりあえず help 表示
+- 動画
+  - https://youtu.be/DWNsL8pUeFU
+
+- help 表示
 
 ~~~
 $ ./raspberrypi_video -h
