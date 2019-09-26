@@ -39,7 +39,7 @@ Webにて、動作事例が掲載されているものがありますが、基�
 
 | Name         |Quantity|Remarks|
 |--------------|--------|-------|
-|Lepton 2.5    |  1 |I thought it works without problems (maybe)|
+|Lepton 2.5    |  1 |I thought it works without problems (probably)|
 |Lepton 3.5    |  1 |I didn't know that it works good or not.|
 |Breakout Board|  2 ||
 |cable         |  * ||
