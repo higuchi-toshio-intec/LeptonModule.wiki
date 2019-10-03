@@ -20,19 +20,18 @@
 - I found a bad explanation on the link.
   - FLIR reports that combining Breakout Board and Lepton 3.x have some problems ......
 
-## Inquired and reply (japanese text only)
+## Inquiry result
 
 ~~~
-Lepton 3.0及び3.5とBreakout Boardとの組み合わせでは、FLIR社より不具合が報告されております。
-基本的には、Lepton3.xのためにSPIバスサイクルを確保出来ていれば問題は生じません。
-LinuxなどマルチタスクOSを搭載しているボード上で使われた場合、スケジューリング等問題を起こす
-可能性はあります。これは、Lepton3.xあるいはBreakout Boardのハードウエア的な問題ではありません。
-ソフトウエアでの対応を、お客様に促すものです。
+FLIR reports that combining Lepton 3.0/3.5 and Breakout Board have some problems.
+Basically, if you keep SPI bus cycle for Lepton 3.x, there is no problem.
+In multitasking OS such as Linux, scheduling and other problems may occur.
+It's not a hardware issue with Lepton 3.x or Breakout Board.
+You must be handled by software.
 
-FLIR社と致しましては、Lepton3.xは、マイコンを搭載しているPureThermal2との組み合わせを推奨しており、
-Breakout Board利用でのリファレンスも提供しておりません。
-Webにて、動作事例が掲載されているものがありますが、基本的には、それらを含め、お使いになられる
-プログラムとその実行結果の検証は、お客様ご自身で行っていたただく必要があります。
+FLIR recommends that Lepton 3.x be combined with PureThermal2.
+There is no reference on the use of breakout boards.
+Some examples are posted on the web, but basically you have to check the program and its execution results yourself.
 ~~~
 
 ## Purchase list
