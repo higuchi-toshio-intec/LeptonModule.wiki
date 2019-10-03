@@ -7,7 +7,7 @@
 
 **But it is not easy way.**
 
-# Specification aboud Lepton
+# Specification about Lepton
 - There are 2 series of Lepton. ( 2.x /  3.x )
 - The big difference is the number of pixels.
   - Lepton 2.x : 80x60 (4800) pixels.
